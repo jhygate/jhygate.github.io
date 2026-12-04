@@ -1,5 +1,51 @@
 [
   {
+    "title": "Prism Planet",
+    "by": "Noel Cody",
+    "url": "https://noelcody.itch.io/prism-planet",
+    "store": "itch.io",
+    "image": "/assets/games/prism-planet-01dcc3.webp",
+    "tagline": "Bounce and become PRISMATIC (PICO-8).",
+    "wide": false,
+    "tags": [
+      "2d",
+      "exploration",
+      "metroidvania",
+      "pico 8",
+      "pixel art",
+      "platformer"
+    ],
+    "platforms": "Browser",
+    "browser": true,
+    "played": "2026-12",
+    "hours": null,
+    "stars": null,
+    "note": "So neat, perfect metordivania, such good game feel"
+  },
+  {
+    "title": "windows into",
+    "by": "zhuemi, Kash Hodges",
+    "url": "https://zhuemi.itch.io/windows-into",
+    "store": "itch.io",
+    "image": "/assets/games/windows-into-4d908e.webp",
+    "tagline": "a desktop time capsule",
+    "wide": false,
+    "tags": [
+      "2d",
+      "8 bit",
+      "bitsy",
+      "mental health",
+      "pixel art",
+      "short"
+    ],
+    "platforms": "Browser",
+    "browser": true,
+    "played": "2026-11",
+    "hours": null,
+    "stars": null,
+    "note": "I love game poems"
+  },
+  {
     "title": "Spectral Slash",
     "by": "abhimonk",
     "url": "https://abhimonk.itch.io/spectral-slash",
