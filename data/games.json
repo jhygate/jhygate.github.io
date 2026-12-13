@@ -1,5 +1,28 @@
 [
   {
+    "title": "FLUSHED AWAY",
+    "by": "OXY",
+    "url": "https://oxy6.itch.io/flushed-away-damn",
+    "store": "itch.io",
+    "image": "/assets/games/flushed-away-0fcaa6.webp",
+    "tagline": "noise pollution",
+    "wide": false,
+    "tags": [
+      "3d",
+      "action",
+      "atmospheric",
+      "experimental",
+      "noise",
+      "parody"
+    ],
+    "platforms": "Browser, Windows",
+    "browser": true,
+    "played": "2026-12",
+    "hours": null,
+    "stars": null,
+    "note": "I dont know what this is apart from art"
+  },
+  {
     "title": "Prism Planet",
     "by": "Noel Cody",
     "url": "https://noelcody.itch.io/prism-planet",
