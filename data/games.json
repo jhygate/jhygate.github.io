@@ -1,5 +1,28 @@
 [
   {
+    "title": "No Signal for Lost Souls",
+    "by": "Kai Salmon, boyanbotev, Andrey Sulimov",
+    "url": "https://kaisalmon.itch.io/no-signal-for-lost-souls",
+    "store": "itch.io",
+    "image": "/assets/games/no-signal-for-lost-souls-72160d.webp",
+    "tagline": "\"Dungeon Crawler\" about exploring an abandoned power station, and trying to stay sane",
+    "wide": false,
+    "tags": [
+      "2 bit",
+      "atmospheric",
+      "grayscale",
+      "horror",
+      "photography",
+      "pixel art"
+    ],
+    "platforms": "Browser, Windows",
+    "browser": true,
+    "played": "2026-12",
+    "hours": null,
+    "stars": null,
+    "note": "Love 1-bit, cool phone mechanic"
+  },
+  {
     "title": "FLUSHED AWAY",
     "by": "OXY",
     "url": "https://oxy6.itch.io/flushed-away-damn",
