@@ -1,5 +1,27 @@
 [
   {
+    "title": "AGLOBO",
+    "by": "Daniel Moreno",
+    "url": "https://daz.itch.io/aglobo",
+    "store": "itch.io",
+    "image": "/assets/games/aglobo-6ffe5b.webp",
+    "tagline": "Short turn-based puzzle game",
+    "wide": false,
+    "tags": [
+      "2d",
+      "pixel art",
+      "puzzle",
+      "short",
+      "turn based"
+    ],
+    "platforms": "Browser, Windows",
+    "browser": true,
+    "played": "2026-12",
+    "hours": null,
+    "stars": null,
+    "note": "Cute"
+  },
+  {
     "title": "No Signal for Lost Souls",
     "by": "Kai Salmon, boyanbotev, Andrey Sulimov",
     "url": "https://kaisalmon.itch.io/no-signal-for-lost-souls",
